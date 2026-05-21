@@ -1,0 +1,13 @@
+# Personal data - contains your chat IDs
+chat_registry.json
+
+# First-run flag
+.first_run_done
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
